@@ -1,19 +1,19 @@
-# Universal EQ - releases
+# EQ universal - lançamentos
 
-Installable APKs and update manifests for Universal EQ.
+APKs instaláveis e manifestos de atualização para Universal EQ.
 
-This repository contains **release artifacts only**. There is no source code here, and no credentials are embedded in any APK.
+Este repositório contém **apenas artefatos de lançamento**. Não há código-fonte aqui e nenhuma credencial está incorporada em nenhum APK.
 
-## Install
+## Instalar
 
-Download the newest `Universal-EQ-<version>.apk` from the releases page and open it on Android 8 or newer. The system EQ needs Android 9 or newer.
+Baixe o `Universal-EQ-<version>.apk` mais recente na página de lançamentos e abra-o no Android 8 ou mais recente. O equalizador do sistema precisa do Android 9 ou mais recente.
 
-## In-app updates
+## Atualizações no app
 
-The app checks this repository on launch and offers the next version. Each release is tagged `universal-eq-v<versionCode>` and carries:
+O app verifica este repositório na inicialização e oferece a próxima versão. Cada versão é marcada com `universal-eq-v<versionCode>` e carrega:
 
 - `Universal-EQ-<version>.apk`
 - `universal-eq-update.json`
 - `update.json`
 
-Only the APK and these manifests are published. Source code and build outputs are never uploaded here.
+Somente o APK e esses manifestos são publicados. O código-fonte e as artefatos de build nunca são carregados aqui.
