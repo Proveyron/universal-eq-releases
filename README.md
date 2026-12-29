@@ -12,8 +12,6 @@ Baixe o `Universal-EQ-<version>.apk` mais recente na página de lançamentos e a
 
 O app verifica este repositório na inicialização e oferece a próxima versão. Cada versão é marcada com `universal-eq-v<versionCode>` e carrega:
 
-- `Universal-EQ-<version>.apk`
-- `universal-eq-update.json`
-- `update.json`
+- `Universal-EQ-<version>.apk `-` universal-eq-update.json `-` update.json`
 
 Somente o APK e esses manifestos são publicados. O código-fonte e as artefatos de build nunca são carregados aqui.
